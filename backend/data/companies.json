@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "miulqt69kvvmij3q3d",
+    "name": "GiftCo",
+    "email": "contact@giftco.com",
+    "password": "$2a$10$AiEctArlCyVtwquHwJNphuvHB5zirY6U1SZDj4BppJTf1UjWq0bca",
+    "description": "Leading premium gift supplier with over 15 years of experience. We specialize in curated, high-quality gifts for every occasion.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.241Z",
+    "updatedAt": "2025-12-06T18:03:20.243Z"
+  },
+  {
+    "_id": "miulqt94mc5rfery2hj",
+    "name": "LuxuryGifts",
+    "email": "info@luxurygifts.com",
+    "password": "$2a$10$qmUgUpt8f2CkMsP2MKu48uw9ZtqYajU1WuZuPi.haN9YrsOURPlMa",
+    "description": "Exclusive luxury items specialist offering designer brands and premium products from around the world.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.344Z",
+    "updatedAt": "2025-12-06T18:03:20.344Z"
+  },
+  {
+    "_id": "miulqtbmdmr61783r5",
+    "name": "TechGifts",
+    "email": "hello@techgifts.com",
+    "password": "$2a$10$de7jYrjVU8oRCgVAjkf56.tbPKJrnqloAjpQI08FpBYX8reMlz85O",
+    "description": "Your trusted source for cutting-edge electronics and innovative gadgets. Latest technology wrapped as perfect gifts.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.434Z",
+    "updatedAt": "2025-12-06T18:03:20.434Z"
+  },
+  {
+    "_id": "miulqte7mo9i8ax05cl",
+    "name": "FashionHub",
+    "email": "support@fashionhub.com",
+    "password": "$2a$10$mAaUAzf9KwWQq4HOrJoQe.ikXyx6ISbZ1GSVum9kDHug.SM7prEOm",
+    "description": "Trendsetting fashion and accessories boutique featuring contemporary styles and timeless classics.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.527Z",
+    "updatedAt": "2025-12-06T18:03:20.527Z"
+  },
+  {
+    "_id": "miulqtgo2megcrgyt7q",
+    "name": "HomeEssentials",
+    "email": "care@homeessentials.com",
+    "password": "$2a$10$simaqVmkbycS76S5UPFfM.Qew6LwZNVOmdyCJx3J1Dr1BzoLqppmO",
+    "description": "Premium home and living products that transform houses into homes with comfort and warmth.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.616Z",
+    "updatedAt": "2025-12-06T18:03:20.616Z"
+  },
+  {
+    "_id": "miulqtjdufr3ks35brp",
+    "name": "KidsWorld",
+    "email": "hello@kidsworld.com",
+    "password": "$2a$10$BSO7jooYUlu0YJWUqXCDR.U3wvVmz1oxXhTbGnmHH8Hg7BsA2LwGe",
+    "description": "Magical gifts for children of all ages. Educational toys, games, and fun items that spark imagination.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1515488764276-beab7607c1e6?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.713Z",
+    "updatedAt": "2025-12-06T18:03:20.713Z"
+  },
+  {
+    "_id": "miulqtlqblrns6l481j",
+    "name": "YouthTrends",
+    "email": "info@youthtrends.com",
+    "password": "$2a$10$XaQUP77gQxN0f2/3RpRP8OtBsTXzgHFGauqYqdQVPy9pUOQ2FNVV6",
+    "description": "Cool and trendy gifts for teenagers and young adults. From gadgets to fashion, we know what youth loves.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.798Z",
+    "updatedAt": "2025-12-06T18:03:20.798Z"
+  },
+  {
+    "_id": "miulqtossh2smvn131f",
+    "name": "EleganceStore",
+    "email": "contact@elegancestore.com",
+    "password": "$2a$10$9Duk4qobJ9oRJIBNBc0cV.x4RE/4uezi6Lza033tqTQp2cacIP7pG",
+    "description": "Sophisticated gifts for discerning adults. Luxury items, fine accessories, and timeless pieces.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.908Z",
+    "updatedAt": "2025-12-06T18:03:20.908Z"
+  },
+  {
+    "_id": "miulqtrbhqs4wli93ko",
+    "name": "TeachersTreasure",
+    "email": "support@teacherstreasure.com",
+    "password": "$2a$10$oJUtvCimHrCQrdllUZPhTeT8K42w152tJLRpeJJfr.qBSrEpM2sZm",
+    "description": "Thoughtful gifts for educators. Appreciation items, classroom supplies, and personalized presents.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:20.999Z",
+    "updatedAt": "2025-12-06T18:03:20.999Z"
+  },
+  {
+    "_id": "miulqtts38exozhbexo",
+    "name": "RomanceGifts",
+    "email": "love@romancegifts.com",
+    "password": "$2a$10$AEuJ5RPtImIW0/ZJiOJxnu/zEbroLX4BhKhpoYGIENgYrqJjrPXYC",
+    "description": "Romantic gifts for couples. Perfect presents to express love and strengthen relationships.",
+    "verified": true,
+    "logo": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=100&h=100&fit=crop&q=80",
+    "createdAt": "2025-12-06T18:03:21.088Z",
+    "updatedAt": "2025-12-06T18:03:21.088Z"
+  }
+]
